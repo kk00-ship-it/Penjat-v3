@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    border-collapse:collapse;
+}
+body{
+    background-image: url("../IMG/fondo2.jpg");
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+.game{
+    display: grid;
+    grid-template-columns: 50% 40%;
+    width: 70%;
+    margin-inline: 25%;
+    gap: 10%;
+    margin-top: 2%;
+}
+.left{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height:70vh;
+    flex-direction: column;
+    gap: 40px;
+}
+
+#imagen{
+    height: 6cm;
+    width: 6cm;
+    background-color: aliceblue;
+    margin-top: 40px;
+}
+
+#palabra{
+    height: 1cm;
+    width: 10cm;
+    background-color: aliceblue;
+    box-shadow: 1px 1px 5px black;
+    color: black
+    ;
+}
+
+input{
+    scale: 170%;
+    width: 5%;
+}
+
+button{
+    scale: 150%;
+    padding: 5px;
+    border: none;
+    background-color: rgb(202, 51, 51);
+    color: white;
+    border-radius: 10px;
+}
+
+button:hover{background-color: rgb(134, 8, 8);}
+button:active{transform: translateY(2px);}
+
+
+#letras{
+    background-color: white;
+    min-height: 11cm;
+    width: 7cm;
+    margin-inline: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+}
